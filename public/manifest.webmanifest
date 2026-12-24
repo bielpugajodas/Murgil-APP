@@ -1,0 +1,9 @@
+{
+  "name": "Murgil",
+  "short_name": "Murgil",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#d8eef0",
+  "theme_color": "#0b5e74",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
